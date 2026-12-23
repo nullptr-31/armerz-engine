@@ -36,7 +36,7 @@ BraceWrapping:
 BreakBeforeBinaryOperators: All
 BreakBeforeConceptDeclarations: false
 ColumnLimit: 80
-IncludeBlocks: Merge
+IncludeBlocks: Preserve
 IndentExternBlock: Indent
 IndentRequiresClause: false
 IndentWidth: 4
